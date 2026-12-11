@@ -5,7 +5,7 @@
 
 Make Windows faster. Lighter. Better.
 
-TWEAKS Free is a Windows optimization toolkit developed by **Taqi Abbas (SoftDaisy)**.
+TWEAKS Free is a Windows optimization toolkit developed by **Taqi Abbas**.
 
 ---
 
