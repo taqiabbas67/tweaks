@@ -1,4 +1,4 @@
-# 🌊 TWEAKS FREE
+🌊 TWEAKS FREE
 
 ⚡ PERFORMANCE REDEFINED.
 
@@ -72,10 +72,10 @@ Note: Results vary depending on hardware, Windows version, drivers and system co
 
 🔗 OFFICIAL LINKS
 
-- 🌐 Website: https://trytweaks.pages.dev/
-- 📖 Explore: https://trytweaks.pages.dev/explore/
-- 💎 Premium: https://trytweaks.pages.dev/premium/
-- ⬇️ Download: https://trytweaks.pages.dev/download/
+- 🌐 "Website" (https://trytweaks.pages.dev/)
+- 📖 "Explore" (https://trytweaks.pages.dev/explore/)
+- 💎 "Premium" (https://trytweaks.pages.dev/premium/)
+- ⬇️ "Download" (https://trytweaks.pages.dev/download/)
 
 ---
 
